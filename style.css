@@ -1,0 +1,770 @@
+:root{
+    --pink:#e84393;
+}
+
+*{
+margin :0;padding:0;
+box-sizing: border-box;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+outline: none;border: none;
+text-decoration: none;
+text-transform: capitalize;
+transition: 2s linear;
+
+}
+
+html{
+    font-size: 62.5%;
+    scroll-behavior:smooth;
+    scroll-padding-top:6rem ;
+    overflow-x: hidden;
+}
+
+section{
+padding: .2rem 9%;
+}
+
+.home .content .btn{
+    display: inline-block;
+    
+    border-radius: 25px;
+    background:#e91e63;
+    color: white;
+    padding: 12px 30px;
+    
+    font-size: 1.1rem;
+text-decoration: none;
+transition: 0.3s;
+}
+
+.home .content .btn:hover{
+    background: #c2185b;
+
+}
+
+.home{
+    display:flex;
+    align-items: center;
+    min-height: 100vh;
+    background: url(../flower.jpeg)  ;
+    background-size:cover ;
+    background-position: center -110px ;
+
+}
+
+header{
+    position:inherit;
+    top:0;left:0;right:0;
+    background:#fff;
+    padding:2rem 9%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    z-index: 1000;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+
+}
+
+header .logo{
+font-size: 3rem;
+color:#333;
+font-weight: bolder;
+}
+
+header .logo span{
+    color:var(--pink);
+
+}
+
+header .navbar a{
+    font-size: 21px;
+    font-weight: 500;
+    padding:0 1.5rem;
+    color:#666;
+
+}
+header .navbar a:hover{
+    color:  var(--pink);
+}
+
+header .icons a{
+    font-size: 3rem;
+    color:#333;
+    margin-left: 1.5rem;
+
+}
+header .icons a:hover{
+    color:var(--pink);
+}
+header #toggler{
+    display:none;
+}
+
+header .fa-bars{
+    font-size: 3rem;
+    color: #333;
+border-radius: .5rem;
+padding: .5rem 1.5rem;
+cursor: pointer;
+border: .1rem solid rgba(0,0,0,.3);
+display: none;
+}
+
+.home .content{
+    max-width: 550px;
+}
+.home .content h3{
+    font-size: 4rem;
+    color: #222;
+    margin-bottom: 10px;
+}
+.home .content span{
+    font-size: 2.5rem;
+    color:#e91e63;
+   margin-bottom: 15px;
+}
+.home .content p{
+    font-size: 1.2rem;
+    color:#666;
+     margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+
+/* Heading Styling */
+.heading {
+    text-align: center;
+     /* ਥੋੜ੍ਹਾ ਲਾਈਟ ਪਿੰਕ ਬੈਕਗ੍ਰਾਊਂਡ */
+    color: #333;
+    font-size: 4rem;
+    padding: 1rem;
+    margin: 2rem 0;
+    background:rgba(255, 51, 153, .05);
+    border-radius: .5rem;
+}
+
+ .heading span {
+    color:var(--pink);
+
+ }
+/* Flexbox Layout: Video & Content Side-by-Side */
+
+.about .row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding:2rem 0;
+    padding-bottom: 3rem;
+
+}
+.about .row .video_container {
+    flex: 1 1 60rem;
+    position: relative;
+    height:45rem;
+    overflow: hidden;
+    border-radius: 2rem;
+}
+.about .row .video_container video {
+    width: 100%;
+    border: 1.5rem solid #fff;
+   object-fit: cover;
+  height: 100%;
+    border-radius: 2rem;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+}
+
+.about .row .video_container h3 {
+    position: absolute;
+    top: 50%;
+    text-align: center;
+    transform: translateY(-50%);
+    font-size: 3rem;
+    background:#fff;
+    width: 100%;
+   mix-blend-mode: screen;
+    padding: 1rem 2rem;
+    
+    
+}
+
+/*.about .row .content {
+    flex: 1 1 30rem;
+}
+.about .row .content h3 {
+    font-size: 2.2rem;
+    color: #333;
+    
+}
+.about .row .content p {
+    font-size: 1.5rem;
+    color: #999;
+    padding: .5rem 0;
+    padding-top: 1rem;
+    line-height: 1.5;
+}*/
+
+/* Right Side Content - Beautiful Pinkish Styling */
+.about .row .content {
+    flex: 1 1 30rem;
+    background: #fff0f5; /* ਲਾਈਟ ਸੋਫਟ ਪਿੰਕ ਬੈਕਗ੍ਰਾਊਂਡ */
+    padding: 2.5rem;
+    border-radius: 1rem;
+    border-left: .5rem solid #e84393; /* ਖੱਬੇ ਪਾਸੇ ਸੁੰਦਰ ਪਿੰਕ ਬਾਰਡਰ */
+    box-shadow: 0 .5rem 1.5rem rgba(232, 67, 147, 0.1);
+}
+
+/* Heading - Why Choose Us? */
+.about .row .content h3 {
+    font-size: 2.6rem;
+    color: #d63384; /* ਡਾਰਕ ਪਿੰਕ ਅਟ੍ਰੈਕਟਿਵ ਕਲਰ */
+    font-weight: 700;
+    margin-bottom: 1rem;
+    letter-spacing: .1rem;
+}
+
+/* Paragraph Text */
+.about .row .content p {
+    font-size: 1.4rem;
+    color: #555;
+    line-height: 1.8;
+    padding: 1rem 0;
+    font-family: 'Poppins', sans-serif; /* ਸਾਫ਼ ਅਤੇ ਮੋਡਰਨ ਫੌਂਟ */
+}
+
+/* Learn More Button - Stylish Pink Button */
+.about .row .content .btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 1rem 2.8rem;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3); /* ਪਿੰਕ ਗ੍ਰੇਡੀਐਂਟ ਕਲਰ */
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: 600;
+    border-radius: 2.5rem;
+    text-decoration: none;
+    box-shadow: 0 .4rem 1rem rgba(255, 117, 140, 0.4);
+    transition: all .3s ease;
+}
+
+.about .row .content .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 .6rem 1.5rem rgba(255, 117, 140, 0.6);
+    background: linear-gradient(135deg, #e84393, #d63384);
+}
+
+/*.icons-container{
+    background: #eee;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+.icons-container .icons{
+    background: #fff;
+    display: flex;
+    border: .1rem solid rgba(0,0,0,.1);
+   flex: 1 1 25rem;
+    padding: 2rem;
+    align-items: center;
+}
+
+.icons-container .icons img{
+    height: 5rem;
+    margin-right: 2rem;
+}
+
+.icons-container .icons h3{
+  color: #333;
+   height: 5rem;
+  padding-bottom: .5rem;
+  font-size: 1.5rem;
+}
+
+.icons-container .icons span{
+  color: #555;
+  height: 5rem;
+  font-size: 1.3rem;
+}*/
+
+.icons-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 40px 5%;
+    background: #fff8fb;
+    box-sizing: border-box;
+}
+
+/* Individual Service Box */
+.icons-container .icons {
+    display: flex;
+    align-items: center;
+    gap:1rem;
+    padding: 15px 12px;
+    background: #ffffff;
+    border: 1px solid #e0b1c5;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(190, 80, 120, 0.08);
+    transition: all 0.3s ease;
+    min-width: 0;
+}
+
+/* Hover Effect */
+.icons-container .icons:hover {
+    transform:translateY(-5px);
+    box-shadow: 0 8px 22px rgba(190, 80, 120, 0.15);
+    border-color: #e84393;
+}
+
+/* Service Icons */
+.icons-container .icons img {
+    width: 65px;
+    height: 65px;
+    max-width: 65px;
+    max-height: 65px;
+    object-fit: contain;
+    flex-shrink: 0;
+    margin-right: 0.5rem;
+    filter: drop-shadow(0 4px 8px rgba(0,0,0,0.15));
+    transition: transform 0.3s ease;
+}
+
+.icons-container .icons:hover img{
+    transform: scale(1.12);
+}
+
+.icons-container .icons img[src*="delivery"] {
+    width: 85px !important;
+    height: 85px !important;
+    max-width: 85px !important;
+    max-height: 85px !important;
+    margin-right: -10px; /* ਆਈਕਨ ਨੂੰ ਸਹੀ ਬੈਲੇਂਸ ਕਰਨ ਲਈ */
+    margin-top: -8px;
+}
+
+.icons-container .icons img[src*="gifts"] {
+    width: 85px !important;
+    height: 85px !important;
+    max-width: 85px !important;
+    max-height: 85px !important;
+    margin-right: -10px; 
+    margin-left: -6px;/* ਆਈਕਨ ਨੂੰ ਸਹੀ ਬੈਲੇਂਸ ਕਰਨ ਲਈ */
+    margin-top: -4px;
+}
+
+.icons-container .icons img[src*="payment"] {
+    width: 85px !important;
+    height: 85px !important;
+    max-width: 85px !important;
+    max-height: 85px !important;
+    margin-right: -6px; /* ਆਈਕਨ ਨੂੰ ਸਹੀ ਬੈਲੇਂਸ ਕਰਨ ਲਈ */
+    margin-top: -8px;
+}
+
+.icons-container .icons img[src*="return"] {
+    width: 65px !important;
+    height: 65px !important;
+    max-width: 65px !important;
+    max-height: 65px !important;
+    margin-right: -10px; /* ਆਈਕਨ ਨੂੰ ਸਹੀ ਬੈਲੇਂਸ ਕਰਨ ਲਈ */
+    margin-top: -6px;
+}
+/* Heading */
+.icons-container .icons h3 {
+    color: #333333;
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0 0 8px;
+   
+    padding: 0;
+}
+
+/* Description */
+.icons-container .icons span {
+    color: #888888;
+    font-size: 13px;
+    line-height: 1.5;
+    display: block;
+    height: auto;
+}
+
+/*.products .box-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.products .box-container .box{
+    flex: 1 1 25rem;
+    box-shadow: 0 .5 1.5rem rgba(0,0,0,.1);
+    border-radius: .5rem;
+    border: .1rem solid rgba(0,0,0,.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.products .box-container .box .discount{
+    position: absolute;
+    top: 1rem;left:1rem;
+    padding: .7rem 1rem;
+    font-size: 2rem;
+    color: var(--pink);
+    background: rgba(255, 51, 153, .05);
+    z-index: 1;
+    border-radius: .5rem;
+}
+
+.products .box-container .box .image{
+    position: relative;
+    text-align: center;
+    padding: 1rem;
+    overflow: hidden;
+    background: #f9f9f9;
+}
+
+.products .box-container .box .image img{
+    height: 20rem;
+    width: 100%;
+    object-fit: contain;
+    padding: 1rem;
+}
+
+.products .box-container .box:hover .image img{
+   transform: scale(1.1);
+}*/
+/* --- Products Section Styling --- */
+
+.products {
+    background: #fdfbfb; /* Soft background color */
+    padding: 3rem 9%;
+}
+
+.products .heading {
+    text-align: center;
+    font-size: 3.5rem;
+    color: #333;
+    margin-bottom: 3rem;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.products .heading span {
+    color: var(--pink, #e84393); /* Highlight color */
+}
+
+/* Box Container */
+.products .box-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem; /* Thoda gap behtar lagne ke liye */
+}
+
+/* Individual Product Card */
+.products .box-container .box {
+    flex: 1 1 30rem;
+    background: #fff;
+    box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, 0.08);
+    border-radius: 1rem; /* Thoda smooth corners */
+    border: .1rem solid rgba(0, 0, 0, 0.05);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover transition */
+}
+
+/* Hover Effect on Card */
+.products .box-container .box:hover {
+    transform: translateY(-0.5rem); /* Card halka sa upar uthega */
+    box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.15);
+}
+
+/* Discount Badge Styling */
+.products .box-container .box .discount {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    padding: .5rem 1rem;
+    font-size: 1.4rem;
+    color: var(--pink, #e84393);
+    background: rgba(232, 67, 147, 0.1);
+    z-index: 1;
+    border-radius: .5rem;
+    font-weight: 600;
+}
+
+/* Product Image Container & Image */
+.products .box-container .box .image {
+    position: relative;
+    text-align: center;
+    padding-top: 2rem;
+    background: #f7f9fa; /* Image ke peeche subtle light background */
+    overflow: hidden;
+}
+
+.products .box-container .box img {
+    height: 22rem;
+    width: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+/* Image Zoom on Card Hover */
+.products .box-container .box:hover img {
+    transform: scale(1.05); /* Hover par image halki zoom hogi */
+}
+
+/* Content Inside Box (Title, Price, Buttons) */
+.products .box-container .box .content {
+    padding: 2rem;
+    text-align: center;
+    background: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.products .box-container .box .content h3 {
+    font-size: 1.5rem;
+    color: #121212;
+    font-weight: 600;
+}
+
+.products .box-container .box .content .price {
+    font-size: 1.8rem;
+    color: var(--pink, #e84393);
+    font-weight: 700;
+    padding-top: 1rem;
+}
+
+.products .box-container .box .content .price span {
+    font-size: 1.3rem;
+    color: #999;
+    text-decoration: line-through;
+    font-weight: normal;
+    margin-left: .5rem;
+}
+
+/* Add to Cart Button Styling (Agar aapne button add kiya ho) */
+.products .box-container .box .content .btn {
+    display: block;
+    margin-top: 1.5rem;
+    padding: 0.8rem 1.5rem;
+    background: var(--pink, #e84393);
+    color: #fff;
+    font-size: 1.5rem;
+    border-radius: .5rem;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.products .box-container .box .content .btn:hover {
+    background: #d63077;
+}
+
+/* --- Review Section Styling --- */
+
+.review {
+    padding: 3rem 9%;
+    background: #fdfbfb;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.review .heading {
+    text-align: center;
+    font-size: 3.5rem;
+    color: #333;
+    margin-bottom: 3rem;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.review .heading span {
+    color: var(--pink, #e84393);
+}
+
+/* Box Container */
+.review .box-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    justify-content: center;
+}
+
+/* Review Box Card */
+.review .box-container .box {
+    flex: 1 1 30rem;
+    background: #ffffff;
+    border-radius: 1.2rem;
+    padding: 2.5rem 2rem;
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.06);
+    border: 0.1rem solid rgba(232, 67, 147, 0.15);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Card Hover Effect */
+.review .box-container .box:hover {
+    transform: translateY(-0.6rem);
+    box-shadow: 0 1rem 2.5rem rgba(232, 67, 147, 0.18);
+    border-color: var(--pink, #e84393);
+}
+
+/* Star Rating */
+.review .box-container .box .stars {
+    margin-bottom: 1.2rem;
+}
+
+.review .box-container .box .stars i {
+    font-size: 1.7rem;
+    color: var(--pink, #e84393);
+}
+
+/* Review Text */
+.review .box-container .box p {
+    font-size: 1.4rem;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+/* User Info Layout */
+.review .box-container .box .user {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.review .box-container .box .user img {
+    height: 5.5rem;
+    width: 5.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 0.2rem solid var(--pink, #e84393);
+}
+
+.review .box-container .box .user .user-info h3 {
+    font-size: 1.7rem;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.review .box-container .box .user .user-info span {
+    font-size: 1.3rem;
+    color: #95a5a6;
+}
+
+/* Quote Icon at Bottom-Right */
+.review .box-container .box .quote-icon {
+    position: absolute;
+    bottom: 2rem;
+    right: 2rem;
+    font-size: 4rem;
+    color: rgba(232, 67, 147, 0.12);
+    pointer-events: none;
+    transition: color 0.3s ease;
+}
+
+.review .box-container .box:hover .quote-icon {
+    color: rgba(232, 67, 147, 0.25);
+}
+
+#contact {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#contact h2 {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 600;
+  color: #333333;
+  background-color: rgba(232, 67, 147, 0.08);
+  padding: 12px;
+  margin-bottom: 28px;
+  border-radius: 4px;
+}
+
+#contact h2 span {
+  color: #e84393;
+}
+
+#contact .contact-row {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+#contact form {
+  flex: 1;
+  padding: 28px;
+  background-color: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+#contact input,
+#contact textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  color: #333333;
+  background-color: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+#contact input::placeholder,
+#contact textarea::placeholder {
+  color: #999999;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+  border-color: #e84393;
+}
+
+#contact textarea {
+  resize: none;
+}
+
+#contact button {
+  align-self: flex-start;
+  margin-top: 6px;
+  padding: 12px 28px;
+  font-size: 15px;
+  color: #ffffff;
+  background-color: #333333;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+#contact button:hover {
+  background-color: #e84393;
+}
+
+#contact .contact-image {
+  flex: 1;
+  text-align: center;
+}
+
+#contact .contact-image img {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  #contact .contact-row {
+    flex-direction: column-reverse;
+  }
+}
